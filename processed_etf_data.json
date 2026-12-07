@@ -1,373 +1,451 @@
 {
   "00981A": {
     "name": "統一台股增長",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "23.13",
-    "change_value": "-1.02",
-    "change_percent": "-4.22%",
-    "daily_changes": [
-      {
-        "code": "3711",
-        "name": "日月光投控",
-        "type": "增持",
-        "count_change": 1856,
-        "weight_change": 0.52,
-        "prev_count": 25561,
-        "prev_weight": 5.01,
-        "current_count": 27417,
-        "current_weight": 5.53
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "type": "減持",
-        "count_change": -666,
-        "weight_change": -0.38,
-        "prev_count": 2248,
-        "prev_weight": 1.23,
-        "current_count": 1582,
-        "current_weight": 0.85
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "type": "新增",
-        "count_change": 592,
-        "weight_change": 0.04,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 592,
-        "current_weight": 0.04
-      },
-      {
-        "code": "2449",
-        "name": "京元電子",
-        "type": "增持",
-        "count_change": 150,
-        "weight_change": 0.02,
-        "prev_count": 7806,
-        "prev_weight": 0.54,
-        "current_count": 7956,
-        "current_weight": 0.56
-      },
-      {
-        "code": "3443",
-        "name": "創意",
-        "type": "增持",
-        "count_change": 82,
-        "weight_change": 0.34,
-        "prev_count": 1095,
-        "prev_weight": 2.42,
-        "current_count": 1177,
-        "current_weight": 2.76
-      }
-    ]
-  },
-  "00980A": {
-    "name": "野村臺灣智慧優選主動式ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "19.15",
-    "change_value": "-0.61",
-    "change_percent": "-3.09%",
-    "daily_changes": []
-  },
-  "00982A": {
-    "name": "群益台灣精選強棒主動式ETF基金",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "17.26",
-    "change_value": "-0.74",
-    "change_percent": "-4.11%",
-    "daily_changes": []
-  },
-  "00992A": {
-    "name": "群益台灣科技創新主動式ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "13.56",
-    "change_value": "-0.63",
-    "change_percent": "-4.44%",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "21.30",
+    "change_value": "-1.83",
+    "change_percent": "-7.91%",
     "daily_changes": [
       {
         "code": "3661",
         "name": "世芯-KY",
-        "type": "增持",
-        "count_change": 100,
-        "weight_change": 1.09,
-        "prev_count": 266,
-        "prev_weight": 2.45,
-        "current_count": 366,
-        "current_weight": 3.54
-      },
-      {
-        "code": "3026",
-        "name": "禾伸堂",
-        "type": "增持",
-        "count_change": 30,
-        "weight_change": 0.09,
-        "prev_count": 1088,
-        "prev_weight": 1.1,
-        "current_count": 1118,
-        "current_weight": 1.19
-      }
-    ]
-  },
-  "00994A": {
-    "name": "第一金台股優選主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "13.01",
-    "change_value": "-0.43",
-    "change_percent": "-3.20%",
-    "daily_changes": []
-  },
-  "00995A": {
-    "name": "中信台灣卓越主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "13.07",
-    "change_value": "-0.48",
-    "change_percent": "-3.54%",
-    "daily_changes": [
-      {
-        "code": "2610",
-        "name": "中華航空",
-        "type": "刪除",
-        "count_change": -390,
-        "weight_change": -0.21,
-        "prev_count": 392,
-        "prev_weight": 0.21,
-        "current_count": 2,
-        "current_weight": 0
-      },
-      {
-        "code": "2449",
-        "name": "京元電子",
-        "type": "增持",
-        "count_change": 50,
-        "weight_change": 0.26,
-        "prev_count": 96,
-        "prev_weight": 0.51,
-        "current_count": 146,
-        "current_weight": 0.77
-      },
-      {
-        "code": "4770",
-        "name": "上品綜合工業股份有限公司",
         "type": "減持",
-        "count_change": -35,
-        "weight_change": -0.22,
-        "prev_count": 70,
-        "prev_weight": 0.45,
-        "current_count": 35,
-        "current_weight": 0.23
-      },
-      {
-        "code": "2368",
-        "name": "金像電子",
-        "type": "減持",
-        "count_change": -9,
-        "weight_change": -0.36,
-        "prev_count": 99,
-        "prev_weight": 2.4,
-        "current_count": 90,
-        "current_weight": 2.04
-      },
-      {
-        "code": "3711",
-        "name": "日月光投資控股",
-        "type": "增持",
-        "count_change": 6,
-        "weight_change": 0.14,
-        "prev_count": 225,
-        "prev_weight": 3.35,
-        "current_count": 231,
-        "current_weight": 3.49
-      },
-      {
-        "code": "3661",
-        "name": "世芯電子",
-        "type": "增持",
-        "count_change": 2,
-        "weight_change": 0.26,
-        "prev_count": 10,
-        "prev_weight": 1.06,
-        "current_count": 12,
-        "current_weight": 1.32
-      },
-      {
-        "code": "3443",
-        "name": "創意電子",
-        "type": "增持",
-        "count_change": 1,
-        "weight_change": 0.31,
-        "prev_count": 17,
-        "prev_weight": 2.85,
-        "current_count": 18,
-        "current_weight": 3.16
-      }
-    ]
-  },
-  "00987A": {
-    "name": "台新優勢成長主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "13.13",
-    "change_value": "-0.62",
-    "change_percent": "-4.51%",
-    "daily_changes": [
-      {
-        "code": "4991",
-        "name": "環宇 -KY",
-        "type": "刪除",
-        "count_change": -162,
-        "weight_change": -2.22,
-        "prev_count": 162,
-        "prev_weight": 2.22,
+        "count_change": -1,
+        "weight_change": 0.0,
+        "prev_count": 1,
+        "prev_weight": 0,
         "current_count": 0,
         "current_weight": 0.0
       }
     ]
   },
-  "00991A": {
-    "name": "復華未來50主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "13.30",
-    "change_value": "-0.58",
-    "change_percent": "-4.18%",
+  "00980A": {
+    "name": "野村臺灣智慧優選主動式ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "17.70",
+    "change_value": "-1.45",
+    "change_percent": "-7.57%",
+    "daily_changes": []
+  },
+  "00982A": {
+    "name": "群益台灣精選強棒主動式ETF基金",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "15.93",
+    "change_value": "-1.33",
+    "change_percent": "-7.71%",
     "daily_changes": [
       {
-        "code": "DA_NTD",
-        "name": "AFTER DEDUCTING SECURITIES PURCHASES AMOUNT",
-        "type": "新增",
-        "count_change": 2341043,
-        "weight_change": 3.66,
-        "prev_count": -46087,
-        "prev_weight": -0.07,
-        "current_count": 2294956,
-        "current_weight": 3.59
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "type": "減持",
+        "count_change": -993,
+        "weight_change": -0.97,
+        "prev_count": 2060,
+        "prev_weight": 1.96,
+        "current_count": 1067,
+        "current_weight": 0.99
+      },
+      {
+        "code": "6691",
+        "name": "洋基工程",
+        "type": "增持",
+        "count_change": 5,
+        "weight_change": 0.04,
+        "prev_count": 586,
+        "prev_weight": 0.76,
+        "current_count": 591,
+        "current_weight": 0.8
       }
     ]
   },
-  "00403A": {
-    "name": "統一升級50主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/03",
-    "price": "8.43",
-    "change_value": "-0.28",
-    "change_percent": "-3.21%",
+  "00992A": {
+    "name": "群益台灣科技創新主動式ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "12.38",
+    "change_value": "-1.18",
+    "change_percent": "-8.70%",
     "daily_changes": [
-      {
-        "code": "3665",
-        "name": "貿聯-KY",
-        "type": "減持",
-        "count_change": -170,
-        "weight_change": -0.3,
-        "prev_count": 1300,
-        "prev_weight": 1.8,
-        "current_count": 1130,
-        "current_weight": 1.5
-      },
-      {
-        "code": "2454",
-        "name": "聯發科",
-        "type": "增持",
-        "count_change": 90,
-        "weight_change": 0.24,
-        "prev_count": 2050,
-        "prev_weight": 6.33,
-        "current_count": 2140,
-        "current_weight": 6.57
-      },
       {
         "code": "2383",
         "name": "台光電",
         "type": "增持",
-        "count_change": 71,
-        "weight_change": 0.28,
-        "prev_count": 1389,
-        "prev_weight": 4.93,
-        "current_count": 1460,
-        "current_weight": 5.21
-      },
-      {
-        "code": "3661",
-        "name": "世芯-KY",
-        "type": "增持",
-        "count_change": 45,
-        "weight_change": 0.18,
-        "prev_count": 210,
-        "prev_weight": 0.68,
-        "current_count": 255,
-        "current_weight": 0.86
+        "count_change": 2,
+        "weight_change": -0.08,
+        "prev_count": 615,
+        "prev_weight": 6.29,
+        "current_count": 617,
+        "current_weight": 6.21
       }
     ]
   },
-  "00407A": {
-    "name": "凱基主動ETF",
-    "latest_date": "2026/12/04",
-    "previous_date": "2026/12/02",
-    "price": "7.79",
-    "change_value": "-0.31",
-    "change_percent": "-3.83%",
+  "00994A": {
+    "name": "第一金台股優選主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "12.00",
+    "change_value": "-1.01",
+    "change_percent": "-7.76%",
     "daily_changes": [
       {
-        "code": "3034",
-        "name": "聯詠",
+        "code": "8046",
+        "name": "南電",
+        "type": "刪除",
+        "count_change": -76,
+        "weight_change": -1.9,
+        "prev_count": 76,
+        "prev_weight": 1.9,
+        "current_count": 0,
+        "current_weight": 0.0
+      },
+      {
+        "code": "2368",
+        "name": "金像電",
         "type": "減持",
-        "count_change": -280,
-        "weight_change": -0.62,
-        "prev_count": 339,
-        "prev_weight": 0.75,
-        "current_count": 59,
-        "current_weight": 0.13
+        "count_change": -65,
+        "weight_change": -1.9,
+        "prev_count": 136,
+        "prev_weight": 3.92,
+        "current_count": 71,
+        "current_weight": 2.02
       },
       {
         "code": "6669",
         "name": "緯穎",
         "type": "減持",
-        "count_change": -80,
-        "weight_change": -0.61,
-        "prev_count": 174,
-        "prev_weight": 1.32,
-        "current_count": 94,
-        "current_weight": 0.71
+        "count_change": -9,
+        "weight_change": -0.46,
+        "prev_count": 15,
+        "prev_weight": 0.77,
+        "current_count": 6,
+        "current_weight": 0.31
       },
       {
         "code": "6510",
         "name": "精測",
         "type": "減持",
-        "count_change": -65,
-        "weight_change": -0.87,
-        "prev_count": 97,
-        "prev_weight": 1.28,
-        "current_count": 32,
-        "current_weight": 0.41
+        "count_change": -6,
+        "weight_change": -0.55,
+        "prev_count": 28,
+        "prev_weight": 2.45,
+        "current_count": 22,
+        "current_weight": 1.9
+      }
+    ]
+  },
+  "00995A": {
+    "name": "中信台灣卓越主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "12.05",
+    "change_value": "-1.02",
+    "change_percent": "-7.80%",
+    "daily_changes": []
+  },
+  "00987A": {
+    "name": "台新優勢成長主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "11.97",
+    "change_value": "-1.16",
+    "change_percent": "-8.83%",
+    "daily_changes": [
+      {
+        "code": "2330",
+        "name": "台積電",
+        "type": "減持",
+        "count_change": -32,
+        "weight_change": -3.29,
+        "prev_count": 70,
+        "prev_weight": 7.73,
+        "current_count": 38,
+        "current_weight": 4.44
+      }
+    ]
+  },
+  "00991A": {
+    "name": "復華未來50主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "12.15",
+    "change_value": "-1.15",
+    "change_percent": "-8.65%",
+    "daily_changes": [
+      {
+        "code": "DA_NTD",
+        "name": "AFTER DEDUCTING SECURITIES PURCHASES AMOUNT",
+        "type": "減持",
+        "count_change": -751505,
+        "weight_change": -0.9,
+        "prev_count": 2294956,
+        "prev_weight": 3.59,
+        "current_count": 1543452,
+        "current_weight": 2.69
       },
       {
-        "code": "2345",
-        "name": "智邦",
-        "type": "增持",
-        "count_change": 40,
-        "weight_change": 0.26,
+        "code": "6669",
+        "name": "緯穎科技",
+        "type": "減持",
+        "count_change": -300,
+        "weight_change": -0.72,
+        "prev_count": 400,
+        "prev_weight": 0.97,
+        "current_count": 100,
+        "current_weight": 0.25
+      },
+      {
+        "code": "3105",
+        "name": "穩懋半導",
+        "type": "刪除",
+        "count_change": -285,
+        "weight_change": -0.26,
         "prev_count": 285,
-        "prev_weight": 2.21,
-        "current_count": 325,
-        "current_weight": 2.47
+        "prev_weight": 0.26,
+        "current_count": 0,
+        "current_weight": 0.0
       },
       {
-        "code": "6223",
-        "name": "旺矽",
+        "code": "3231",
+        "name": "緯創資通",
+        "type": "減持",
+        "count_change": -200,
+        "weight_change": -0.03,
+        "prev_count": 950,
+        "prev_weight": 0.24,
+        "current_count": 750,
+        "current_weight": 0.21
+      },
+      {
+        "code": "2317",
+        "name": "鴻海精密",
+        "type": "減持",
+        "count_change": -150,
+        "weight_change": -0.03,
+        "prev_count": 700,
+        "prev_weight": 0.24,
+        "current_count": 550,
+        "current_weight": 0.21
+      },
+      {
+        "code": "2330",
+        "name": "台灣積體",
+        "type": "減持",
+        "count_change": -100,
+        "weight_change": 0.43,
+        "prev_count": 4200,
+        "prev_weight": 14.85,
+        "current_count": 4100,
+        "current_weight": 15.28
+      },
+      {
+        "code": "2382",
+        "name": "廣達電腦",
+        "type": "減持",
+        "count_change": -100,
+        "weight_change": -0.02,
+        "prev_count": 550,
+        "prev_weight": 0.23,
+        "current_count": 450,
+        "current_weight": 0.21
+      },
+      {
+        "code": "2408",
+        "name": "南亞科技",
+        "type": "減持",
+        "count_change": -80,
+        "weight_change": -0.04,
+        "prev_count": 430,
+        "prev_weight": 0.24,
+        "current_count": 350,
+        "current_weight": 0.2
+      },
+      {
+        "code": "6805",
+        "name": "富世達股",
+        "type": "刪除",
+        "count_change": -80,
+        "weight_change": -0.24,
+        "prev_count": 80,
+        "prev_weight": 0.24,
+        "current_count": 0,
+        "current_weight": 0.0
+      },
+      {
+        "code": "2454",
+        "name": "聯發科技",
+        "type": "減持",
+        "count_change": -50,
+        "weight_change": 0.28,
+        "prev_count": 1300,
+        "prev_weight": 7.83,
+        "current_count": 1250,
+        "current_weight": 8.11
+      },
+      {
+        "code": "8299",
+        "name": "群聯電子",
+        "type": "減持",
+        "count_change": -15,
+        "weight_change": -0.02,
+        "prev_count": 85,
+        "prev_weight": 0.23,
+        "current_count": 70,
+        "current_weight": 0.21
+      },
+      {
+        "code": "2855",
+        "name": "統一綜合",
+        "type": "新增",
+        "count_change": 9,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 9,
+        "current_weight": 0
+      },
+      {
+        "code": "3008",
+        "name": "大立光電",
+        "type": "減持",
+        "count_change": -1,
+        "weight_change": -0.01,
+        "prev_count": 1,
+        "prev_weight": 0.01,
+        "current_count": 0,
+        "current_weight": 0.0
+      },
+      {
+        "code": "4904",
+        "name": "遠傳電信",
         "type": "增持",
-        "count_change": 10,
-        "weight_change": 0.48,
-        "prev_count": 146,
-        "prev_weight": 3.27,
-        "current_count": 156,
-        "current_weight": 3.75
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
+      },
+      {
+        "code": "3045",
+        "name": "台灣大哥",
+        "type": "增持",
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
+      }
+    ]
+  },
+  "00403A": {
+    "name": "統一升級50主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "7.87",
+    "change_value": "-0.56",
+    "change_percent": "-6.64%",
+    "daily_changes": [
+      {
+        "code": "1303",
+        "name": "南亞",
+        "type": "減持",
+        "count_change": -4400,
+        "weight_change": -0.99,
+        "prev_count": 15100,
+        "prev_weight": 3.17,
+        "current_count": 10700,
+        "current_weight": 2.18
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "type": "減持",
+        "count_change": -200,
+        "weight_change": -0.24,
+        "prev_count": 1750,
+        "prev_weight": 1.68,
+        "current_count": 1550,
+        "current_weight": 1.44
+      },
+      {
+        "code": "6442",
+        "name": "光聖",
+        "type": "減持",
+        "count_change": -70,
+        "weight_change": -0.06,
+        "prev_count": 230,
+        "prev_weight": 0.2,
+        "current_count": 160,
+        "current_weight": 0.14
+      },
+      {
+        "code": "1560",
+        "name": "中砂",
+        "type": "增持",
+        "count_change": 50,
+        "weight_change": 0.06,
+        "prev_count": 1050,
+        "prev_weight": 0.62,
+        "current_count": 1100,
+        "current_weight": 0.68
+      },
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "type": "減持",
+        "count_change": -15,
+        "weight_change": -0.06,
+        "prev_count": 1130,
+        "prev_weight": 1.5,
+        "current_count": 1115,
+        "current_weight": 1.44
+      }
+    ]
+  },
+  "00407A": {
+    "name": "凱基主動ETF",
+    "latest_date": "2026/12/07",
+    "previous_date": "2026/12/04",
+    "price": "7.22",
+    "change_value": "-0.57",
+    "change_percent": "-7.32%",
+    "daily_changes": [
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "type": "減持",
+        "count_change": -60,
+        "weight_change": -0.48,
+        "prev_count": 138,
+        "prev_weight": 1.08,
+        "current_count": 78,
+        "current_weight": 0.6
+      },
+      {
+        "code": "3034",
+        "name": "聯詠",
+        "type": "刪除",
+        "count_change": -59,
+        "weight_change": -0.13,
+        "prev_count": 59,
+        "prev_weight": 0.13,
+        "current_count": 0,
+        "current_weight": 0.0
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "type": "新增",
+        "count_change": 15,
+        "weight_change": 0.32,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 15,
+        "current_weight": 0.32
       }
     ]
   }
