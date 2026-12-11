@@ -38,8 +38,7 @@ jobs:
       - name: 安裝 Chrome
         uses: browser-actions/setup-chrome@v1
         with:
-          # undetected-chromedriver 目前可用的驅動版本為 151，需與瀏覽器主版號一致。
-          chrome-version: '151'
+          # undetected-chromedriver 會下載最新版驅動，釘選舊版 Chrome 會造成驅動與瀏覽器版本不符（本次失敗：ChromeDriver 僅支援 Chrome 158，瀏覽器卻是 151.0.7922.138），請勿釘選版本。
           install-dependencies: true
 
       - name: 安裝套件
