@@ -295,17 +295,6 @@
         "current_weight": 0.0
       },
       {
-        "code": "202612WTX",
-        "name": "115/12台股期貨",
-        "type": "減持",
-        "count_change": -1,
-        "weight_change": -2.74,
-        "prev_count": 0,
-        "prev_weight": 2.74,
-        "current_count": 0,
-        "current_weight": 0.0
-      },
-      {
         "code": "1216",
         "name": "統一企業",
         "type": "增持",
@@ -315,6 +304,17 @@
         "prev_weight": 0.0,
         "current_count": 1,
         "current_weight": 0
+      },
+      {
+        "code": "202612WTX",
+        "name": "115/12台股期貨",
+        "type": "減持",
+        "count_change": -1,
+        "weight_change": -2.74,
+        "prev_count": 0,
+        "prev_weight": 2.74,
+        "current_count": 0,
+        "current_weight": 0.0
       }
     ]
   },
@@ -360,17 +360,6 @@
         "current_weight": 0.71
       },
       {
-        "code": "2059",
-        "name": "川湖",
-        "type": "減持",
-        "count_change": -30,
-        "weight_change": -0.17,
-        "prev_count": 75,
-        "prev_weight": 0.42,
-        "current_count": 45,
-        "current_weight": 0.25
-      },
-      {
         "code": "3653",
         "name": "健策",
         "type": "增持",
@@ -380,6 +369,17 @@
         "prev_weight": 4.96,
         "current_count": 1160,
         "current_weight": 5.1
+      },
+      {
+        "code": "2059",
+        "name": "川湖",
+        "type": "減持",
+        "count_change": -30,
+        "weight_change": -0.17,
+        "prev_count": 75,
+        "prev_weight": 0.42,
+        "current_count": 45,
+        "current_weight": 0.25
       }
     ]
   },

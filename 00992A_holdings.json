@@ -34106,7 +34106,7 @@
     },
     {
         "data_date": "2026/12/11",
-        "is_latest": true,
+        "is_latest": false,
         "price_info": {
             "price": "11.44",
             "change_value": "-1.14",
