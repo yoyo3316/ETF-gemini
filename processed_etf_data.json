@@ -360,17 +360,6 @@
         "current_weight": 0.71
       },
       {
-        "code": "3653",
-        "name": "健策",
-        "type": "增持",
-        "count_change": 30,
-        "weight_change": 0.14,
-        "prev_count": 1130,
-        "prev_weight": 4.96,
-        "current_count": 1160,
-        "current_weight": 5.1
-      },
-      {
         "code": "2059",
         "name": "川湖",
         "type": "減持",
@@ -380,6 +369,17 @@
         "prev_weight": 0.42,
         "current_count": 45,
         "current_weight": 0.25
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "type": "增持",
+        "count_change": 30,
+        "weight_change": 0.14,
+        "prev_count": 1130,
+        "prev_weight": 4.96,
+        "current_count": 1160,
+        "current_weight": 5.1
       }
     ]
   },
