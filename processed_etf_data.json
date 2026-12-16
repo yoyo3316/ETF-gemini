@@ -626,6 +626,17 @@
         "current_weight": 0.0
       },
       {
+        "code": "6278",
+        "name": "台表科",
+        "type": "增持",
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
+      },
+      {
         "code": "6442",
         "name": "光聖",
         "type": "減持",
@@ -646,17 +657,6 @@
         "prev_weight": 0.01,
         "current_count": 0,
         "current_weight": 0.0
-      },
-      {
-        "code": "6278",
-        "name": "台表科",
-        "type": "增持",
-        "count_change": 1,
-        "weight_change": 0.0,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 1,
-        "current_weight": 0
       }
     ]
   },
