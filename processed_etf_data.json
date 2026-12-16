@@ -385,6 +385,17 @@
         "current_weight": 4
       },
       {
+        "code": "8299",
+        "name": "群聯電子",
+        "type": "減持",
+        "count_change": -1,
+        "weight_change": 0.0,
+        "prev_count": 1,
+        "prev_weight": 0,
+        "current_count": 0,
+        "current_weight": 0.0
+      },
+      {
         "code": "2542",
         "name": "興富發建",
         "type": "增持",
@@ -405,17 +416,6 @@
         "prev_weight": 0.0,
         "current_count": 1,
         "current_weight": 0
-      },
-      {
-        "code": "8299",
-        "name": "群聯電子",
-        "type": "減持",
-        "count_change": -1,
-        "weight_change": 0.0,
-        "prev_count": 1,
-        "prev_weight": 0,
-        "current_count": 0,
-        "current_weight": 0.0
       }
     ]
   },
@@ -538,15 +538,15 @@
         "current_weight": 16.67
       },
       {
-        "code": "6187",
-        "name": "萬潤",
-        "type": "增持",
+        "code": "1519",
+        "name": "華城",
+        "type": "新增",
         "count_change": 50,
-        "weight_change": 0.03,
-        "prev_count": 50,
-        "prev_weight": 0.03,
-        "current_count": 100,
-        "current_weight": 0.06
+        "weight_change": 0.02,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 50,
+        "current_weight": 0.02
       },
       {
         "code": "3044",
@@ -560,15 +560,15 @@
         "current_weight": 0.23
       },
       {
-        "code": "1519",
-        "name": "華城",
-        "type": "新增",
+        "code": "6187",
+        "name": "萬潤",
+        "type": "增持",
         "count_change": 50,
-        "weight_change": 0.02,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 50,
-        "current_weight": 0.02
+        "weight_change": 0.03,
+        "prev_count": 50,
+        "prev_weight": 0.03,
+        "current_count": 100,
+        "current_weight": 0.06
       },
       {
         "code": "2454",
@@ -593,15 +593,15 @@
         "current_weight": 5.69
       },
       {
-        "code": "6278",
-        "name": "台表科",
-        "type": "增持",
-        "count_change": 1,
+        "code": "3264",
+        "name": "欣銓",
+        "type": "減持",
+        "count_change": -1,
         "weight_change": 0.0,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 1,
-        "current_weight": 0
+        "prev_count": 1,
+        "prev_weight": 0,
+        "current_count": 0,
+        "current_weight": 0.0
       },
       {
         "code": "8046",
@@ -615,19 +615,8 @@
         "current_weight": 0.0
       },
       {
-        "code": "2059",
-        "name": "川湖",
-        "type": "減持",
-        "count_change": -1,
-        "weight_change": -0.01,
-        "prev_count": 1,
-        "prev_weight": 0.01,
-        "current_count": 0,
-        "current_weight": 0.0
-      },
-      {
-        "code": "3264",
-        "name": "欣銓",
+        "code": "3665",
+        "name": "貿聯-KY",
         "type": "減持",
         "count_change": -1,
         "weight_change": 0.0,
@@ -648,15 +637,26 @@
         "current_weight": 0.0
       },
       {
-        "code": "3665",
-        "name": "貿聯-KY",
+        "code": "2059",
+        "name": "川湖",
         "type": "減持",
         "count_change": -1,
-        "weight_change": 0.0,
+        "weight_change": -0.01,
         "prev_count": 1,
-        "prev_weight": 0,
+        "prev_weight": 0.01,
         "current_count": 0,
         "current_weight": 0.0
+      },
+      {
+        "code": "6278",
+        "name": "台表科",
+        "type": "增持",
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
       }
     ]
   },
