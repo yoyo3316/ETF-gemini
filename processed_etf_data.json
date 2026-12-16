@@ -330,28 +330,6 @@
         "current_weight": 0.0
       },
       {
-        "code": "2610",
-        "name": "中華航空",
-        "type": "增持",
-        "count_change": 1,
-        "weight_change": 0.0,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 1,
-        "current_weight": 0
-      },
-      {
-        "code": "2609",
-        "name": "陽明海運",
-        "type": "增持",
-        "count_change": 1,
-        "weight_change": 0.0,
-        "prev_count": 0,
-        "prev_weight": 0.0,
-        "current_count": 1,
-        "current_weight": 0
-      },
-      {
         "code": "2912",
         "name": "統一超商",
         "type": "增持",
@@ -365,6 +343,28 @@
       {
         "code": "2615",
         "name": "萬海航運",
+        "type": "增持",
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
+      },
+      {
+        "code": "2610",
+        "name": "中華航空",
+        "type": "增持",
+        "count_change": 1,
+        "weight_change": 0.0,
+        "prev_count": 0,
+        "prev_weight": 0.0,
+        "current_count": 1,
+        "current_weight": 0
+      },
+      {
+        "code": "2609",
+        "name": "陽明海運",
         "type": "增持",
         "count_change": 1,
         "weight_change": 0.0,
